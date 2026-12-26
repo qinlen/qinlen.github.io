@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pokebattle-shell-v1'
+const CACHE_NAME = 'pokebattle-shell-v2'
 const SHELL_ASSETS = ['./', './index.html', './manifest.webmanifest', './favicon.webp']
 
 self.addEventListener('install', (event) => {
