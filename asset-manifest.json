@@ -1,0 +1,153 @@
+{
+  "version": "v0.51",
+  "buildId": "v0.51-20ec60b5",
+  "generatedAt": "2026-12-26T15:19:54.893Z",
+  "totalBytes": 7385277,
+  "assets": [
+    {
+      "url": "/assets/battle-aether-ruins-DTxpyWc7.webp",
+      "size": 171470,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/battle-apex-sanctum-DCja_TCT.webp",
+      "size": 146946,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/battle-azure-coast-BEW9FrYX.webp",
+      "size": 150660,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/battle-crimson-caldera-BVX2hk7L.webp",
+      "size": 136454,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/battle-obsidian-mines-D8xEmuHy.webp",
+      "size": 143846,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/battle-verdant-meadow-IjRKbX8o.webp",
+      "size": 198698,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/BattleScreen-CE1prElk.js",
+      "size": 79868,
+      "kind": "code"
+    },
+    {
+      "url": "/assets/BattleScreen-CoV_pngQ.css",
+      "size": 40296,
+      "kind": "code"
+    },
+    {
+      "url": "/assets/biome-props-C7xlI6Y_.webp",
+      "size": 82270,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/camp-basket-BzQqG3Mh.png",
+      "size": 100529,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/camp-curry-BmHp6HYE.png",
+      "size": 89285,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/egg-astral-B9xVLteQ.png",
+      "size": 85126,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/egg-ember-qbNGcdmc.png",
+      "size": 88457,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/egg-meadow-Ck2BMJYf.png",
+      "size": 98018,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/fishing-reel-y2jkeM8G.png",
+      "size": 82378,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/landmarks-CIyKyA1G.webp",
+      "size": 1092858,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/MapScreen-CKbEi5U_.js",
+      "size": 207048,
+      "kind": "code"
+    },
+    {
+      "url": "/assets/MapScreen-pBX1GUZF.css",
+      "size": 54540,
+      "kind": "code"
+    },
+    {
+      "url": "/assets/meadow-CilbzLKL.webp",
+      "size": 812516,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/night-battle-aether-ruins-D70O0LLh.webp",
+      "size": 195506,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/night-battle-apex-sanctum-BpS0F8WX.webp",
+      "size": 188712,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/night-battle-azure-coast-C3EEP3vj.webp",
+      "size": 170382,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/night-battle-crimson-caldera-tPurs7SP.webp",
+      "size": 172730,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/night-battle-obsidian-mines-D3YuZn71.webp",
+      "size": 177338,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/night-battle-verdant-meadow-dLb8e7il.webp",
+      "size": 216924,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/summon-shrine-B5MI7xq5.webp",
+      "size": 374026,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/summon-surge-Cfv06UU9.webp",
+      "size": 207440,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/travelers-jq7UIxE4.webp",
+      "size": 815860,
+      "kind": "image"
+    },
+    {
+      "url": "/assets/wayfarer-CLdm8zaO.webp",
+      "size": 1005096,
+      "kind": "image"
+    }
+  ]
+}

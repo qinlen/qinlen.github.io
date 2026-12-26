@@ -1,4 +1,5 @@
-const CACHE_NAME = 'pokebattle-shell-v2'
+const CACHE_NAME = 'pokebattle-shell-v3'
+const ASSET_CACHE_NAME = 'pokebattle-assets-v1'
 const SHELL_ASSETS = ['./', './index.html', './manifest.webmanifest', './favicon.webp']
 
 self.addEventListener('install', (event) => {
@@ -11,7 +12,11 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))),
+      Promise.all(
+        keys
+          .filter((k) => k !== CACHE_NAME && k !== ASSET_CACHE_NAME)
+          .map((k) => caches.delete(k)),
+      ),
     ),
   )
   self.clients.claim()
@@ -22,8 +27,13 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return
   const url = new URL(request.url)
 
-  // Never cache Supabase, auth, or API requests.
-  if (url.hostname.includes('supabase.co') || url.pathname.startsWith('/api/')) return
+  // Never cache Supabase, auth, API, or asset-manifest requests.
+  if (
+    url.hostname.includes('supabase.co') ||
+    url.pathname.startsWith('/api/') ||
+    url.pathname === '/asset-manifest.json' ||
+    url.pathname.endsWith('/asset-manifest.json')
+  ) return
 
   // Navigation requests: network-first with cached index fallback.
   if (request.mode === 'navigate') {
