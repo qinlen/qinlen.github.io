@@ -1,8 +1,8 @@
 {
-  "version": "v0.51",
-  "buildId": "v0.51-20ec60b5",
-  "generatedAt": "2026-12-26T15:19:54.893Z",
-  "totalBytes": 7385277,
+  "version": "v0.52",
+  "buildId": "v0.52-dce6b89d",
+  "generatedAt": "2026-12-26T15:55:04.780Z",
+  "totalBytes": 7386685,
   "assets": [
     {
       "url": "/assets/battle-aether-ruins-DTxpyWc7.webp",
@@ -35,13 +35,13 @@
       "kind": "image"
     },
     {
-      "url": "/assets/BattleScreen-CE1prElk.js",
-      "size": 79868,
+      "url": "/assets/BattleScreen-CoV_pngQ.css",
+      "size": 40296,
       "kind": "code"
     },
     {
-      "url": "/assets/BattleScreen-CoV_pngQ.css",
-      "size": 40296,
+      "url": "/assets/BattleScreen-uDwNjoO0.js",
+      "size": 79868,
       "kind": "code"
     },
     {
@@ -85,8 +85,8 @@
       "kind": "image"
     },
     {
-      "url": "/assets/MapScreen-CKbEi5U_.js",
-      "size": 207048,
+      "url": "/assets/MapScreen-FeWDq3vK.js",
+      "size": 208456,
       "kind": "code"
     },
     {
