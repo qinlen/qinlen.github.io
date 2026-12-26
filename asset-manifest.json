@@ -1,10 +1,10 @@
 {
-  "version": "v0.56",
-  "buildId": "v0.56-6a693ead",
-  "codeHash": "fcb8a6f60d8cb6df",
+  "version": "v0.57",
+  "buildId": "v0.57-e63127bb",
+  "codeHash": "91453fe64908001e",
   "mandatory": true,
-  "generatedAt": "2026-12-26T17:43:26.047Z",
-  "totalBytes": 7386703,
+  "generatedAt": "2026-12-26T17:56:21.339Z",
+  "totalBytes": 7386709,
   "assets": [
     {
       "url": "/assets/battle-aether-ruins-DTxpyWc7.webp",
@@ -37,8 +37,8 @@
       "kind": "image"
     },
     {
-      "url": "/assets/BattleScreen-CIcbcR_S.js",
-      "size": 79871,
+      "url": "/assets/BattleScreen-CIonDW3a.js",
+      "size": 79872,
       "kind": "code"
     },
     {
@@ -87,8 +87,8 @@
       "kind": "image"
     },
     {
-      "url": "/assets/MapScreen-EJhgZIJY.js",
-      "size": 208471,
+      "url": "/assets/MapScreen-CSTftSnX.js",
+      "size": 208476,
       "kind": "code"
     },
     {
