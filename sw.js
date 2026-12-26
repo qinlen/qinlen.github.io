@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pokebattle-shell-v3'
+const CACHE_NAME = 'pokebattle-shell-v4'
 const ASSET_CACHE_NAME = 'pokebattle-assets-v1'
 const SHELL_ASSETS = ['./', './index.html', './manifest.webmanifest', './favicon.webp']
 
@@ -22,6 +22,12 @@ self.addEventListener('activate', (event) => {
   self.clients.claim()
 })
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting()
+  }
+})
+
 self.addEventListener('fetch', (event) => {
   const { request } = event
   if (request.method !== 'GET') return
@@ -35,13 +41,15 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('/asset-manifest.json')
   ) return
 
-  // Navigation requests: network-first with cached index fallback.
+  // Navigation requests: network-first (no-cache) with cached index fallback so live updates apply immediately.
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request)
+      fetch(new Request(request, { cache: 'no-cache' }))
         .then((res) => {
-          const clone = res.clone()
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone)).catch(() => {})
+          if (res.ok) {
+            const clone = res.clone()
+            caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', clone)).catch(() => {})
+          }
           return res
         })
         .catch(() => caches.match('./index.html').then((r) => r ?? Response.error())),
@@ -49,7 +57,7 @@ self.addEventListener('fetch', (event) => {
     return
   }
 
-  // Same-origin static assets (JS/CSS/icons/manifest): stale-while-revalidate.
+  // Same-origin static assets: hashed /assets/* files are safe to serve cache-first; unhashed files stay fresh.
   if (url.origin === self.location.origin) {
     event.respondWith(
       caches.match(request).then((cached) => {
