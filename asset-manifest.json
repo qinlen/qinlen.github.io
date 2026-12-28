@@ -1,10 +1,10 @@
 {
-  "version": "v0.78",
-  "buildId": "v0.78-60dc56db",
-  "codeHash": "5fcfba73d9496298",
+  "version": "v0.79",
+  "buildId": "v0.79-36d00030",
+  "codeHash": "fe0097ff30467d3b",
   "mandatory": true,
-  "generatedAt": "2026-12-28T22:41:38.425Z",
-  "totalBytes": 12903060,
+  "generatedAt": "2026-12-28T22:52:28.010Z",
+  "totalBytes": 12903063,
   "assets": [
     {
       "url": "./assets/atmosphere-BUlxVdAd.webp",
@@ -42,13 +42,13 @@
       "kind": "image"
     },
     {
-      "url": "./assets/BattleScreen-Cjs7oCO9.js",
-      "size": 86088,
+      "url": "./assets/BattleScreen-D2UyLFNO.css",
+      "size": 55171,
       "kind": "code"
     },
     {
-      "url": "./assets/BattleScreen-D2UyLFNO.css",
-      "size": 55171,
+      "url": "./assets/BattleScreen-D8IJJ7G5.js",
+      "size": 86089,
       "kind": "code"
     },
     {
@@ -122,13 +122,13 @@
       "kind": "image"
     },
     {
-      "url": "./assets/MapScreen-CfT1eHDn.css",
-      "size": 62743,
+      "url": "./assets/MapScreen-BaI-Zi6u.js",
+      "size": 245411,
       "kind": "code"
     },
     {
-      "url": "./assets/MapScreen-CTGD27ZQ.js",
-      "size": 245409,
+      "url": "./assets/MapScreen-CfT1eHDn.css",
+      "size": 62743,
       "kind": "code"
     },
     {
