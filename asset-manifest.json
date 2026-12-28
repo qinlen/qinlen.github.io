@@ -1,10 +1,10 @@
 {
-  "version": "v0.64",
-  "buildId": "v0.64-02de0e34",
-  "codeHash": "9c7273d445456eef",
+  "version": "v0.65",
+  "buildId": "v0.65-481ae62a",
+  "codeHash": "c1bb617f0705326d",
   "mandatory": true,
-  "generatedAt": "2026-12-27T18:45:34.118Z",
-  "totalBytes": 13681138,
+  "generatedAt": "2026-12-28T06:27:24.306Z",
+  "totalBytes": 13681441,
   "assets": [
     {
       "url": "/assets/atmosphere-BUlxVdAd.webp",
@@ -42,7 +42,7 @@
       "kind": "image"
     },
     {
-      "url": "/assets/BattleScreen-CnsPz0g4.js",
+      "url": "/assets/BattleScreen-DeDEBdBD.js",
       "size": 82662,
       "kind": "code"
     },
@@ -122,13 +122,13 @@
       "kind": "image"
     },
     {
-      "url": "/assets/MapScreen-B2HiEM0q.js",
+      "url": "/assets/MapScreen-CEPVnBBa.js",
       "size": 232678,
       "kind": "code"
     },
     {
-      "url": "/assets/MapScreen-Cx07f_ze.css",
-      "size": 57152,
+      "url": "/assets/MapScreen-D35JpYsw.css",
+      "size": 57455,
       "kind": "code"
     },
     {
