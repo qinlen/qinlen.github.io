@@ -1,9 +1,9 @@
 {
-  "version": "v0.66",
-  "buildId": "v0.66-33be496a",
-  "codeHash": "b41fd05196fb9f22",
+  "version": "v0.67",
+  "buildId": "v0.67-e9c2dc55",
+  "codeHash": "ecf65d3972375b4e",
   "mandatory": true,
-  "generatedAt": "2026-12-28T06:49:09.532Z",
+  "generatedAt": "2026-12-28T07:37:34.307Z",
   "totalBytes": 13681567,
   "assets": [
     {
@@ -42,7 +42,7 @@
       "kind": "image"
     },
     {
-      "url": "/assets/BattleScreen-B-GGWiEO.js",
+      "url": "/assets/BattleScreen-BkG8Ak40.js",
       "size": 82662,
       "kind": "code"
     },
@@ -122,7 +122,7 @@
       "kind": "image"
     },
     {
-      "url": "/assets/MapScreen-BPC9O_YN.js",
+      "url": "/assets/MapScreen-CBkznV4T.js",
       "size": 232804,
       "kind": "code"
     },
