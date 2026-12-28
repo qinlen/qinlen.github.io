@@ -1,213 +1,213 @@
 {
-  "version": "v0.77",
-  "buildId": "v0.77-844d6b2e",
-  "codeHash": "0088276674734ad2",
+  "version": "v0.78",
+  "buildId": "v0.78-60dc56db",
+  "codeHash": "5fcfba73d9496298",
   "mandatory": true,
-  "generatedAt": "2026-12-28T22:00:17.706Z",
-  "totalBytes": 12902535,
+  "generatedAt": "2026-12-28T22:41:38.425Z",
+  "totalBytes": 12903060,
   "assets": [
     {
-      "url": "/assets/atmosphere-BUlxVdAd.webp",
+      "url": "./assets/atmosphere-BUlxVdAd.webp",
       "size": 847964,
       "kind": "image"
     },
     {
-      "url": "/assets/battle-aether-ruins-DTxpyWc7.webp",
+      "url": "./assets/battle-aether-ruins-DTxpyWc7.webp",
       "size": 171470,
       "kind": "image"
     },
     {
-      "url": "/assets/battle-apex-sanctum-DCja_TCT.webp",
+      "url": "./assets/battle-apex-sanctum-DCja_TCT.webp",
       "size": 146946,
       "kind": "image"
     },
     {
-      "url": "/assets/battle-azure-coast-BEW9FrYX.webp",
+      "url": "./assets/battle-azure-coast-BEW9FrYX.webp",
       "size": 150660,
       "kind": "image"
     },
     {
-      "url": "/assets/battle-crimson-caldera-BVX2hk7L.webp",
+      "url": "./assets/battle-crimson-caldera-BVX2hk7L.webp",
       "size": 136454,
       "kind": "image"
     },
     {
-      "url": "/assets/battle-obsidian-mines-D8xEmuHy.webp",
+      "url": "./assets/battle-obsidian-mines-D8xEmuHy.webp",
       "size": 143846,
       "kind": "image"
     },
     {
-      "url": "/assets/battle-verdant-meadow-IjRKbX8o.webp",
+      "url": "./assets/battle-verdant-meadow-IjRKbX8o.webp",
       "size": 198698,
       "kind": "image"
     },
     {
-      "url": "/assets/BattleScreen-D2UyLFNO.css",
+      "url": "./assets/BattleScreen-Cjs7oCO9.js",
+      "size": 86088,
+      "kind": "code"
+    },
+    {
+      "url": "./assets/BattleScreen-D2UyLFNO.css",
       "size": 55171,
       "kind": "code"
     },
     {
-      "url": "/assets/BattleScreen-D9xYF5xK.js",
-      "size": 85787,
-      "kind": "code"
-    },
-    {
-      "url": "/assets/biome-props-C7xlI6Y_.webp",
+      "url": "./assets/biome-props-C7xlI6Y_.webp",
       "size": 82270,
       "kind": "image"
     },
     {
-      "url": "/assets/botany-DSjWxC3p.webp",
+      "url": "./assets/botany-DSjWxC3p.webp",
       "size": 863136,
       "kind": "image"
     },
     {
-      "url": "/assets/camp-basket-BzQqG3Mh.png",
+      "url": "./assets/camp-basket-BzQqG3Mh.png",
       "size": 100529,
       "kind": "image"
     },
     {
-      "url": "/assets/camp-curry-BmHp6HYE.png",
+      "url": "./assets/camp-curry-BmHp6HYE.png",
       "size": 89285,
       "kind": "image"
     },
     {
-      "url": "/assets/caustics-ClcAWA6u.webp",
+      "url": "./assets/caustics-ClcAWA6u.webp",
       "size": 726290,
       "kind": "image"
     },
     {
-      "url": "/assets/egg-astral-B9xVLteQ.png",
+      "url": "./assets/egg-astral-B9xVLteQ.png",
       "size": 85126,
       "kind": "image"
     },
     {
-      "url": "/assets/egg-ember-qbNGcdmc.png",
+      "url": "./assets/egg-ember-qbNGcdmc.png",
       "size": 88457,
       "kind": "image"
     },
     {
-      "url": "/assets/egg-meadow-Ck2BMJYf.png",
+      "url": "./assets/egg-meadow-Ck2BMJYf.png",
       "size": 98018,
       "kind": "image"
     },
     {
-      "url": "/assets/field-finds-BjF5wbVv.webp",
+      "url": "./assets/field-finds-BjF5wbVv.webp",
       "size": 240836,
       "kind": "image"
     },
     {
-      "url": "/assets/fishing-reel-y2jkeM8G.png",
+      "url": "./assets/fishing-reel-y2jkeM8G.png",
       "size": 82378,
       "kind": "image"
     },
     {
-      "url": "/assets/fracture-DNWHAkvr.webp",
+      "url": "./assets/fracture-DNWHAkvr.webp",
       "size": 137178,
       "kind": "image"
     },
     {
-      "url": "/assets/landmarks-CIyKyA1G.webp",
+      "url": "./assets/landmarks-CIyKyA1G.webp",
       "size": 1092858,
       "kind": "image"
     },
     {
-      "url": "/assets/lightning-DacMr-Ll.webp",
+      "url": "./assets/lightning-DacMr-Ll.webp",
       "size": 536424,
       "kind": "image"
     },
     {
-      "url": "/assets/lodges-D80ObCqg.webp",
+      "url": "./assets/lodges-D80ObCqg.webp",
       "size": 757584,
       "kind": "image"
     },
     {
-      "url": "/assets/MapScreen-BgnBzlaS.js",
-      "size": 245185,
-      "kind": "code"
-    },
-    {
-      "url": "/assets/MapScreen-CfT1eHDn.css",
+      "url": "./assets/MapScreen-CfT1eHDn.css",
       "size": 62743,
       "kind": "code"
     },
     {
-      "url": "/assets/motes-DP6KEJmi.webp",
+      "url": "./assets/MapScreen-CTGD27ZQ.js",
+      "size": 245409,
+      "kind": "code"
+    },
+    {
+      "url": "./assets/motes-DP6KEJmi.webp",
       "size": 314850,
       "kind": "image"
     },
     {
-      "url": "/assets/night-battle-aether-ruins-D70O0LLh.webp",
+      "url": "./assets/night-battle-aether-ruins-D70O0LLh.webp",
       "size": 195506,
       "kind": "image"
     },
     {
-      "url": "/assets/night-battle-apex-sanctum-BpS0F8WX.webp",
+      "url": "./assets/night-battle-apex-sanctum-BpS0F8WX.webp",
       "size": 188712,
       "kind": "image"
     },
     {
-      "url": "/assets/night-battle-azure-coast-C3EEP3vj.webp",
+      "url": "./assets/night-battle-azure-coast-C3EEP3vj.webp",
       "size": 170382,
       "kind": "image"
     },
     {
-      "url": "/assets/night-battle-crimson-caldera-tPurs7SP.webp",
+      "url": "./assets/night-battle-crimson-caldera-tPurs7SP.webp",
       "size": 172730,
       "kind": "image"
     },
     {
-      "url": "/assets/night-battle-obsidian-mines-D3YuZn71.webp",
+      "url": "./assets/night-battle-obsidian-mines-D3YuZn71.webp",
       "size": 177338,
       "kind": "image"
     },
     {
-      "url": "/assets/night-battle-verdant-meadow-dLb8e7il.webp",
+      "url": "./assets/night-battle-verdant-meadow-dLb8e7il.webp",
       "size": 216924,
       "kind": "image"
     },
     {
-      "url": "/assets/radiance-D8CNlKTW.webp",
+      "url": "./assets/radiance-D8CNlKTW.webp",
       "size": 570722,
       "kind": "image"
     },
     {
-      "url": "/assets/rangers-DvgLWWLl.webp",
+      "url": "./assets/rangers-DvgLWWLl.webp",
       "size": 366088,
       "kind": "image"
     },
     {
-      "url": "/assets/sanctuaries-BlWiPKuc.webp",
+      "url": "./assets/sanctuaries-BlWiPKuc.webp",
       "size": 581332,
       "kind": "image"
     },
     {
-      "url": "/assets/summon-crystal-gold-CEm4jBGi.webp",
+      "url": "./assets/summon-crystal-gold-CEm4jBGi.webp",
       "size": 121732,
       "kind": "image"
     },
     {
-      "url": "/assets/summon-shrine-B5MI7xq5.webp",
+      "url": "./assets/summon-shrine-B5MI7xq5.webp",
       "size": 374026,
       "kind": "image"
     },
     {
-      "url": "/assets/summon-surge-Cfv06UU9.webp",
+      "url": "./assets/summon-surge-Cfv06UU9.webp",
       "size": 207440,
       "kind": "image"
     },
     {
-      "url": "/assets/trainer-ridge-B9RUjGaa.webp",
+      "url": "./assets/trainer-ridge-B9RUjGaa.webp",
       "size": 198504,
       "kind": "image"
     },
     {
-      "url": "/assets/travelers-jq7UIxE4.webp",
+      "url": "./assets/travelers-jq7UIxE4.webp",
       "size": 815860,
       "kind": "image"
     },
     {
-      "url": "/assets/wayfarer-CLdm8zaO.webp",
+      "url": "./assets/wayfarer-CLdm8zaO.webp",
       "size": 1005096,
       "kind": "image"
     }
