@@ -1,10 +1,10 @@
 {
-  "version": "v0.82",
-  "buildId": "v0.82-90b711ab",
-  "codeHash": "7006a3ae28442cc7",
+  "version": "v0.91",
+  "buildId": "v0.91-c5a0bafc",
+  "codeHash": "9dff31ac79d9b154",
   "mandatory": true,
-  "generatedAt": "2026-12-29T04:07:30.745Z",
-  "totalBytes": 12913022,
+  "generatedAt": "2026-12-29T12:56:09.526Z",
+  "totalBytes": 13933771,
   "assets": [
     {
       "url": "./assets/atmosphere-BUlxVdAd.webp",
@@ -42,13 +42,13 @@
       "kind": "image"
     },
     {
-      "url": "./assets/BattleScreen-BokeJ9fZ.css",
-      "size": 60242,
+      "url": "./assets/BattleScreen-B8CTv-jn.css",
+      "size": 60306,
       "kind": "code"
     },
     {
-      "url": "./assets/BattleScreen-DQhCYFgR.js",
-      "size": 86091,
+      "url": "./assets/BattleScreen-De42RmI9.js",
+      "size": 86485,
       "kind": "code"
     },
     {
@@ -62,13 +62,23 @@
       "kind": "image"
     },
     {
-      "url": "./assets/camp-basket-BzQqG3Mh.png",
-      "size": 100529,
+      "url": "./assets/camp-basket-n2tBiKQG.png",
+      "size": 121538,
       "kind": "image"
     },
     {
-      "url": "./assets/camp-curry-BmHp6HYE.png",
-      "size": 89285,
+      "url": "./assets/camp-curry-CktWB-QO.png",
+      "size": 131307,
+      "kind": "image"
+    },
+    {
+      "url": "./assets/camp-kitchen-Bzwu7eNY.webp",
+      "size": 83366,
+      "kind": "image"
+    },
+    {
+      "url": "./assets/camp-pot-K1XvOqsp.png",
+      "size": 117963,
       "kind": "image"
     },
     {
@@ -77,18 +87,23 @@
       "kind": "image"
     },
     {
-      "url": "./assets/egg-astral-B9xVLteQ.png",
-      "size": 85126,
+      "url": "./assets/egg-astral-Cz0wH1x5.png",
+      "size": 85686,
       "kind": "image"
     },
     {
-      "url": "./assets/egg-ember-qbNGcdmc.png",
-      "size": 88457,
+      "url": "./assets/egg-ember-vr8p_oJH.png",
+      "size": 92902,
       "kind": "image"
     },
     {
-      "url": "./assets/egg-meadow-Ck2BMJYf.png",
-      "size": 98018,
+      "url": "./assets/egg-meadow-CuJve-rd.png",
+      "size": 88864,
+      "kind": "image"
+    },
+    {
+      "url": "./assets/egg-tidal-NeXA0TyH.png",
+      "size": 86271,
       "kind": "image"
     },
     {
@@ -97,8 +112,8 @@
       "kind": "image"
     },
     {
-      "url": "./assets/fishing-reel-y2jkeM8G.png",
-      "size": 82378,
+      "url": "./assets/fishing-reel-hHZgTkni.png",
+      "size": 99247,
       "kind": "image"
     },
     {
@@ -112,6 +127,11 @@
       "kind": "image"
     },
     {
+      "url": "./assets/lava-clouds-D1JWC5uS.webp",
+      "size": 321738,
+      "kind": "image"
+    },
+    {
       "url": "./assets/lightning-DacMr-Ll.webp",
       "size": 536424,
       "kind": "image"
@@ -122,13 +142,13 @@
       "kind": "image"
     },
     {
-      "url": "./assets/MapScreen-CQSTAqUE.css",
-      "size": 64402,
+      "url": "./assets/MapScreen-BMj586-Q.css",
+      "size": 64347,
       "kind": "code"
     },
     {
-      "url": "./assets/MapScreen-Dnl4YhRx.js",
-      "size": 248638,
+      "url": "./assets/MapScreen-CfGPjyc7.js",
+      "size": 253675,
       "kind": "code"
     },
     {
@@ -174,6 +194,11 @@
     {
       "url": "./assets/rangers-DvgLWWLl.webp",
       "size": 366088,
+      "kind": "image"
+    },
+    {
+      "url": "./assets/route-scenery-CH7a9zHn.webp",
+      "size": 330220,
       "kind": "image"
     },
     {
